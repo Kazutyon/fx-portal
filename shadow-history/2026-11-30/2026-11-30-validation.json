@@ -1,0 +1,359 @@
+{
+  "date": "2026-11-30",
+  "generated_at_jst": "2026-11-30T10:55:06+09:00",
+  "source_count": 3,
+  "event_count": 23,
+  "confirmed_count": 0,
+  "events": [
+    {
+      "time_jst": "08:50",
+      "country": "JPY",
+      "name": "Prelim Industrial Production m/m",
+      "importance": "low",
+      "forecast": "2.0%",
+      "previous": "2.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "08:50",
+      "country": "JPY",
+      "name": "Retail Sales y/y",
+      "importance": "low",
+      "forecast": "2.7%",
+      "previous": "2.3%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:00",
+      "country": "AUD",
+      "name": "MI Inflation Gauge m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "0.5%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:00",
+      "country": "NZD",
+      "name": "ANZ Business Confidence",
+      "importance": "low",
+      "forecast": null,
+      "previous": "52.5",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:30",
+      "country": "AUD",
+      "name": "Company Operating Profits q/q",
+      "importance": "low",
+      "forecast": "1.4%",
+      "previous": "1.8%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:30",
+      "country": "AUD",
+      "name": "Household Spending m/m",
+      "importance": "low",
+      "forecast": "0.3%",
+      "previous": "0.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:30",
+      "country": "AUD",
+      "name": "Private Sector Credit m/m",
+      "importance": "low",
+      "forecast": "0.5%",
+      "previous": "0.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "10:05",
+      "country": "JPY",
+      "name": "BOJ Gov Ueda Speaks",
+      "importance": "high",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "10:30",
+      "country": "CNY",
+      "name": "Manufacturing PMI",
+      "importance": "low",
+      "forecast": "49.4",
+      "previous": "49.3",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "10:30",
+      "country": "CNY",
+      "name": "Non-Manufacturing PMI",
+      "importance": "low",
+      "forecast": "49.6",
+      "previous": "49.7",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "14:00",
+      "country": "JPY",
+      "name": "Housing Starts y/y",
+      "importance": "low",
+      "forecast": "-6.8%",
+      "previous": "-2.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "EUR",
+      "name": "German Import Prices m/m",
+      "importance": "low",
+      "forecast": "1.3%",
+      "previous": "2.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "EUR",
+      "name": "German Retail Sales m/m",
+      "importance": "low",
+      "forecast": "1.5%",
+      "previous": "-2.0%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:29",
+      "country": "EUR",
+      "name": "German Prelim CPI m/m",
+      "importance": "medium",
+      "forecast": "-0.3%",
+      "previous": "-0.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:00",
+      "country": "CHF",
+      "name": "GDP q/q",
+      "importance": "low",
+      "forecast": "0.2%",
+      "previous": "1.9%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:00",
+      "country": "CHF",
+      "name": "KOF Economic Barometer",
+      "importance": "low",
+      "forecast": "107.9",
+      "previous": "107.6",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:30",
+      "country": "GBP",
+      "name": "M4 Money Supply m/m",
+      "importance": "low",
+      "forecast": "0.2%",
+      "previous": "0.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:30",
+      "country": "GBP",
+      "name": "Mortgage Approvals",
+      "importance": "low",
+      "forecast": "53K",
+      "previous": "53K",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:30",
+      "country": "GBP",
+      "name": "Net Lending to Individuals m/m",
+      "importance": "low",
+      "forecast": "5.6B",
+      "previous": "5.8B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Italian Prelim CPI m/m",
+      "importance": "low",
+      "forecast": "-0.2%",
+      "previous": "0.9%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "GDP m/m",
+      "importance": "high",
+      "forecast": "-0.1%",
+      "previous": "0.0%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:30",
+      "country": "EUR",
+      "name": "ECB President Lagarde Speaks",
+      "importance": "medium",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:45",
+      "country": "USD",
+      "name": "Chicago PMI",
+      "importance": "low",
+      "forecast": "54.2",
+      "previous": "55.3",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "single source: 08:50 JPY Prelim Industrial Production m/m",
+    "single source: 08:50 JPY Retail Sales y/y",
+    "single source: 09:00 AUD MI Inflation Gauge m/m",
+    "single source: 09:00 NZD ANZ Business Confidence",
+    "single source: 09:30 AUD Company Operating Profits q/q",
+    "single source: 09:30 AUD Household Spending m/m",
+    "single source: 09:30 AUD Private Sector Credit m/m",
+    "single source: 10:05 JPY BOJ Gov Ueda Speaks",
+    "single source: 10:30 CNY Manufacturing PMI",
+    "single source: 10:30 CNY Non-Manufacturing PMI",
+    "single source: 14:00 JPY Housing Starts y/y",
+    "single source: 16:00 EUR German Import Prices m/m",
+    "single source: 16:00 EUR German Retail Sales m/m",
+    "single source: 16:29 EUR German Prelim CPI m/m",
+    "single source: 17:00 CHF GDP q/q",
+    "single source: 17:00 CHF KOF Economic Barometer",
+    "single source: 18:30 GBP M4 Money Supply m/m",
+    "single source: 18:30 GBP Mortgage Approvals",
+    "single source: 18:30 GBP Net Lending to Individuals m/m",
+    "single source: 19:00 EUR Italian Prelim CPI m/m",
+    "single source: 22:30 CAD GDP m/m",
+    "single source: 23:30 EUR ECB President Lagarde Speaks",
+    "single source: 23:45 USD Chicago PMI",
+    "no events confirmed by a second source or official schedule"
+  ],
+  "publish_ready": false
+}
