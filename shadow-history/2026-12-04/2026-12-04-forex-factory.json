@@ -1,0 +1,137 @@
+{
+  "source": "forex-factory-weekly-feed",
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T05:31:29+09:00",
+  "events": [
+    {
+      "time_jst": "00:00",
+      "country": "USD",
+      "name": "Factory Orders m/m",
+      "importance": "low",
+      "forecast": "0.4%",
+      "previous": "1.8%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "00:00",
+      "country": "USD",
+      "name": "ISM Services PMI",
+      "importance": "medium",
+      "forecast": "54.6",
+      "previous": "54.5",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "00:30",
+      "country": "USD",
+      "name": "Natural Gas Storage",
+      "importance": "low",
+      "forecast": "-22B",
+      "previous": "-24B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:45",
+      "country": "EUR",
+      "name": "French Industrial Production m/m",
+      "importance": "low",
+      "forecast": "0.2%",
+      "previous": "-0.5%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "18:30",
+      "country": "GBP",
+      "name": "Construction PMI",
+      "importance": "low",
+      "forecast": "44.2",
+      "previous": "43.6",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Italian Retail Sales m/m",
+      "importance": "low",
+      "forecast": "0.1%",
+      "previous": "0.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Retail Sales m/m",
+      "importance": "low",
+      "forecast": "0.3%",
+      "previous": "-0.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Employment Change",
+      "importance": "high",
+      "forecast": "19.2K",
+      "previous": "-4.7K",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Unemployment Rate",
+      "importance": "high",
+      "forecast": "6.7%",
+      "previous": "6.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Average Hourly Earnings m/m",
+      "importance": "high",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Non-Farm Employment Change",
+      "importance": "high",
+      "forecast": "92K",
+      "previous": "165K",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Unemployment Rate",
+      "importance": "high",
+      "forecast": "4.1%",
+      "previous": "4.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "23:30",
+      "country": "EUR",
+      "name": "German Buba President Nagel Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    }
+  ]
+}
