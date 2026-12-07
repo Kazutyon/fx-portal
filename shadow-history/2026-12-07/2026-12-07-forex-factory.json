@@ -1,0 +1,147 @@
+{
+  "source": "forex-factory-weekly-feed",
+  "date": "2026-12-07",
+  "fetched_at": "2026-12-07T10:51:53+09:00",
+  "events": [
+    {
+      "time_jst": "09:29",
+      "country": "AUD",
+      "name": "ANZ Job Advertisements m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "2.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "09:30",
+      "country": "AUD",
+      "name": "ANZ Job Advertisements m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "4.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "14:00",
+      "country": "JPY",
+      "name": "Leading Indicators",
+      "importance": "low",
+      "forecast": "117.0%",
+      "previous": "116.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:00",
+      "country": "EUR",
+      "name": "German Factory Orders m/m",
+      "importance": "low",
+      "forecast": "0.9%",
+      "previous": "4.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Lloyds HPI m/m",
+      "importance": "low",
+      "forecast": "0.2%",
+      "previous": "-0.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "17:00",
+      "country": "CHF",
+      "name": "Foreign Currency Reserves",
+      "importance": "low",
+      "forecast": null,
+      "previous": "759B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "17:00",
+      "country": "CHF",
+      "name": "Unemployment Rate",
+      "importance": "low",
+      "forecast": "3.1%",
+      "previous": "3.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "18:15",
+      "country": "GBP",
+      "name": "BOE Gov Bailey Speaks",
+      "importance": "medium",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "18:30",
+      "country": "EUR",
+      "name": "Sentix Investor Confidence",
+      "importance": "low",
+      "forecast": "1.9",
+      "previous": "2.4",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Final Employment Change q/q",
+      "importance": "low",
+      "forecast": "0.0%",
+      "previous": "0.0%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Revised GDP q/q",
+      "importance": "low",
+      "forecast": "0.4%",
+      "previous": "0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "19:30",
+      "country": "GBP",
+      "name": "MPC Member Breeden Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "20:30",
+      "country": "GBP",
+      "name": "MPC Member Ramsden Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "EUR",
+      "name": "ECB President-Designate Hernandez de Cos Speaks",
+      "importance": "high",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    }
+  ]
+}

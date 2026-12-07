@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-07",
+  "generated_at_jst": "2026-12-07T10:51:54+09:00",
+  "source_count": 3,
+  "event_count": 14,
+  "confirmed_count": 0,
+  "events": [
+    {
+      "time_jst": "09:29",
+      "country": "AUD",
+      "name": "ANZ Job Advertisements m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "2.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:30",
+      "country": "AUD",
+      "name": "ANZ Job Advertisements m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "4.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "14:00",
+      "country": "JPY",
+      "name": "Leading Indicators",
+      "importance": "low",
+      "forecast": "117.0%",
+      "previous": "116.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "EUR",
+      "name": "German Factory Orders m/m",
+      "importance": "low",
+      "forecast": "0.9%",
+      "previous": "4.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Lloyds HPI m/m",
+      "importance": "low",
+      "forecast": "0.2%",
+      "previous": "-0.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:00",
+      "country": "CHF",
+      "name": "Foreign Currency Reserves",
+      "importance": "low",
+      "forecast": null,
+      "previous": "759B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:00",
+      "country": "CHF",
+      "name": "Unemployment Rate",
+      "importance": "low",
+      "forecast": "3.1%",
+      "previous": "3.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:15",
+      "country": "GBP",
+      "name": "BOE Gov Bailey Speaks",
+      "importance": "medium",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:30",
+      "country": "EUR",
+      "name": "Sentix Investor Confidence",
+      "importance": "low",
+      "forecast": "1.9",
+      "previous": "2.4",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Final Employment Change q/q",
+      "importance": "low",
+      "forecast": "0.0%",
+      "previous": "0.0%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Revised GDP q/q",
+      "importance": "low",
+      "forecast": "0.4%",
+      "previous": "0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "19:30",
+      "country": "GBP",
+      "name": "MPC Member Breeden Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "20:30",
+      "country": "GBP",
+      "name": "MPC Member Ramsden Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "EUR",
+      "name": "ECB President-Designate Hernandez de Cos Speaks",
+      "importance": "high",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "single source: 09:29 AUD ANZ Job Advertisements m/m",
+    "single source: 09:30 AUD ANZ Job Advertisements m/m",
+    "single source: 14:00 JPY Leading Indicators",
+    "single source: 16:00 EUR German Factory Orders m/m",
+    "single source: 16:00 GBP Lloyds HPI m/m",
+    "single source: 17:00 CHF Foreign Currency Reserves",
+    "single source: 17:00 CHF Unemployment Rate",
+    "single source: 18:15 GBP BOE Gov Bailey Speaks",
+    "single source: 18:30 EUR Sentix Investor Confidence",
+    "single source: 19:00 EUR Final Employment Change q/q",
+    "single source: 19:00 EUR Revised GDP q/q",
+    "single source: 19:30 GBP MPC Member Breeden Speaks",
+    "single source: 20:30 GBP MPC Member Ramsden Speaks",
+    "single source: 22:30 EUR ECB President-Designate Hernandez de Cos Speaks",
+    "no events confirmed by a second source or official schedule"
+  ],
+  "publish_ready": false
+}
