@@ -1,0 +1,17 @@
+{
+  "source": "us-bea-official-schedule",
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-08T15:44:10+09:00",
+  "events": [
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "U.S. International Trade in Goods and Services, October 2026",
+      "importance": "high",
+      "forecast": null,
+      "previous": null,
+      "official": true,
+      "source_url": "https://www.bea.gov/news/schedule"
+    }
+  ]
+}
