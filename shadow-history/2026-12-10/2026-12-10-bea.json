@@ -1,0 +1,17 @@
+{
+  "source": "us-bea-official-schedule",
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T17:48:43+09:00",
+  "events": [
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "importance": "medium",
+      "forecast": null,
+      "previous": null,
+      "official": true,
+      "source_url": "https://www.bea.gov/news/schedule"
+    }
+  ]
+}
