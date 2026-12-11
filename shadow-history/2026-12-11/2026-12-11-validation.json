@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-11",
+  "generated_at_jst": "2026-12-11T19:12:21+09:00",
+  "source_count": 3,
+  "event_count": 19,
+  "confirmed_count": 0,
+  "events": [
+    {
+      "time_jst": "00:30",
+      "country": "USD",
+      "name": "Natural Gas Storage",
+      "importance": "low",
+      "forecast": "-27B",
+      "previous": "-24B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "03:01",
+      "country": "USD",
+      "name": "30-y Bond Auction",
+      "importance": "low",
+      "forecast": null,
+      "previous": "5.44|2.4",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "03:58",
+      "country": "USD",
+      "name": "Federal Budget Balance",
+      "importance": "low",
+      "forecast": "-264.7B",
+      "previous": "-404.1B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "06:30",
+      "country": "AUD",
+      "name": "Mid-Year Economic and Fiscal Outlook",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "06:30",
+      "country": "NZD",
+      "name": "BusinessNZ Manufacturing Index",
+      "importance": "low",
+      "forecast": null,
+      "previous": "54.9",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Construction Output m/m",
+      "importance": "low",
+      "forecast": "-0.3%",
+      "previous": "0.8%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "GDP m/m",
+      "importance": "high",
+      "forecast": "0.1%",
+      "previous": "0.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Goods Trade Balance",
+      "importance": "low",
+      "forecast": "-21.0B",
+      "previous": "-22.3B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Index of Services 3m/3m",
+      "importance": "low",
+      "forecast": "0.6%",
+      "previous": "0.9%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Industrial Production m/m",
+      "importance": "low",
+      "forecast": "-0.1%",
+      "previous": "0.3%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Manufacturing Production m/m",
+      "importance": "low",
+      "forecast": "0.0%",
+      "previous": "0.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:45",
+      "country": "EUR",
+      "name": "French Final CPI m/m",
+      "importance": "low",
+      "forecast": "-0.7%",
+      "previous": "-0.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:00",
+      "country": "EUR",
+      "name": "Italian Industrial Production m/m",
+      "importance": "low",
+      "forecast": "-0.2%",
+      "previous": "1.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:30",
+      "country": "GBP",
+      "name": "Consumer Inflation Expectations",
+      "importance": "low",
+      "forecast": null,
+      "previous": "3.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Italian Quarterly Unemployment Rate",
+      "importance": "low",
+      "forecast": "5.6%",
+      "previous": "5.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "19:15",
+      "country": "EUR",
+      "name": "ECOFIN Meetings",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Building Permits m/m",
+      "importance": "low",
+      "forecast": "1.3%",
+      "previous": "-4.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:40",
+      "country": "USD",
+      "name": "FOMC Member Barkin Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:40",
+      "country": "USD",
+      "name": "FOMC Member Goolsbee Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "single source: 00:30 USD Natural Gas Storage",
+    "single source: 03:01 USD 30-y Bond Auction",
+    "single source: 03:58 USD Federal Budget Balance",
+    "single source: 06:30 AUD Mid-Year Economic and Fiscal Outlook",
+    "single source: 06:30 NZD BusinessNZ Manufacturing Index",
+    "single source: 16:00 GBP Construction Output m/m",
+    "single source: 16:00 GBP GDP m/m",
+    "single source: 16:00 GBP Goods Trade Balance",
+    "single source: 16:00 GBP Index of Services 3m/3m",
+    "single source: 16:00 GBP Industrial Production m/m",
+    "single source: 16:00 GBP Manufacturing Production m/m",
+    "single source: 16:45 EUR French Final CPI m/m",
+    "single source: 18:00 EUR Italian Industrial Production m/m",
+    "single source: 18:30 GBP Consumer Inflation Expectations",
+    "single source: 19:00 EUR Italian Quarterly Unemployment Rate",
+    "single source: 19:15 EUR ECOFIN Meetings",
+    "single source: 22:30 CAD Building Permits m/m",
+    "single source: 23:40 USD FOMC Member Barkin Speaks",
+    "single source: 23:40 USD FOMC Member Goolsbee Speaks",
+    "no events confirmed by a second source or official schedule"
+  ],
+  "publish_ready": false
+}
