@@ -1,0 +1,167 @@
+{
+  "source": "forex-factory-weekly-feed",
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-14T17:58:20+09:00",
+  "events": [
+    {
+      "time_jst": "06:30",
+      "country": "NZD",
+      "name": "BusinessNZ Services Index",
+      "importance": "low",
+      "forecast": null,
+      "previous": "51.7",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "08:50",
+      "country": "JPY",
+      "name": "Tankan Manufacturing Index",
+      "importance": "low",
+      "forecast": "26",
+      "previous": "24",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "08:50",
+      "country": "JPY",
+      "name": "Tankan Non-Manufacturing Index",
+      "importance": "low",
+      "forecast": "35",
+      "previous": "35",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "09:01",
+      "country": "GBP",
+      "name": "Rightmove HPI m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "-1.8%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "13:30",
+      "country": "JPY",
+      "name": "Revised Industrial Production m/m",
+      "importance": "low",
+      "forecast": "-1.6%",
+      "previous": "-1.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "17:00",
+      "country": "CHF",
+      "name": "SECO Consumer Climate",
+      "importance": "low",
+      "forecast": "-40",
+      "previous": "-45",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "18:03",
+      "country": "CNY",
+      "name": "M2 Money Supply y/y",
+      "importance": "low",
+      "forecast": "7.1%",
+      "previous": "7.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "18:03",
+      "country": "CNY",
+      "name": "New Loans",
+      "importance": "low",
+      "forecast": "220B",
+      "previous": "-100B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "CPI m/m",
+      "importance": "high",
+      "forecast": "-0.4%",
+      "previous": "0.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Common CPI y/y",
+      "importance": "medium",
+      "forecast": "2.6%",
+      "previous": "2.5%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Core CPI m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Manufacturing Sales m/m",
+      "importance": "low",
+      "forecast": "2.0%",
+      "previous": "0.0%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Median CPI y/y",
+      "importance": "high",
+      "forecast": "2.1%",
+      "previous": "2.0%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Trimmed CPI y/y",
+      "importance": "high",
+      "forecast": "1.9%",
+      "previous": "1.8%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "FOMC Member Musalem Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "23:30",
+      "country": "GBP",
+      "name": "CB Leading Index m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "-0.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    }
+  ]
+}
