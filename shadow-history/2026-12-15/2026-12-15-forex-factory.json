@@ -1,0 +1,267 @@
+{
+  "source": "forex-factory-weekly-feed",
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T23:57:39+09:00",
+  "events": [
+    {
+      "time_jst": "01:15",
+      "country": "ALL",
+      "name": "G20 Meetings",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "07:30",
+      "country": "AUD",
+      "name": "RBA Assist Gov Kent Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "08:30",
+      "country": "AUD",
+      "name": "Westpac Consumer Sentiment",
+      "importance": "low",
+      "forecast": null,
+      "previous": "-2.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "10:30",
+      "country": "CNY",
+      "name": "New Home Prices m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "-0.15%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "11:00",
+      "country": "CNY",
+      "name": "Fixed Asset Investment ytd/y",
+      "importance": "low",
+      "forecast": "-8.4%",
+      "previous": "-8.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "11:00",
+      "country": "CNY",
+      "name": "Industrial Production y/y",
+      "importance": "low",
+      "forecast": "5.0%",
+      "previous": "4.8%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "11:00",
+      "country": "CNY",
+      "name": "NBS Press Conference",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "11:00",
+      "country": "CNY",
+      "name": "Retail Sales y/y",
+      "importance": "low",
+      "forecast": "0.8%",
+      "previous": "0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "11:00",
+      "country": "CNY",
+      "name": "Unemployment Rate",
+      "importance": "low",
+      "forecast": "5.1%",
+      "previous": "5.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:00",
+      "country": "EUR",
+      "name": "German WPI m/m",
+      "importance": "low",
+      "forecast": "0.5%",
+      "previous": "0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Average Earnings Index 3m/y",
+      "importance": "medium",
+      "forecast": "3.4%",
+      "previous": "3.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Claimant Count Change",
+      "importance": "low",
+      "forecast": "25.3K",
+      "previous": "33.2K",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "HMRC Payrolls Change",
+      "importance": "low",
+      "forecast": "-10K",
+      "previous": "-34K",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Unemployment Rate",
+      "importance": "high",
+      "forecast": "4.6%",
+      "previous": "4.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:30",
+      "country": "CHF",
+      "name": "PPI m/m",
+      "importance": "low",
+      "forecast": "0.4%",
+      "previous": "0.9%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "German ZEW Economic Sentiment",
+      "importance": "low",
+      "forecast": "31.5",
+      "previous": "35.6",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Industrial Production m/m",
+      "importance": "low",
+      "forecast": "-0.1%",
+      "previous": "0.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "ZEW Economic Sentiment",
+      "importance": "low",
+      "forecast": "23.3",
+      "previous": "26.5",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "21:00",
+      "country": "USD",
+      "name": "FOMC Member Bowman Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:15",
+      "country": "CAD",
+      "name": "Housing Starts",
+      "importance": "low",
+      "forecast": "248K",
+      "previous": "245K",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:15",
+      "country": "USD",
+      "name": "ADP Weekly Employment Change",
+      "importance": "low",
+      "forecast": null,
+      "previous": "9.0K",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Wholesale Sales m/m",
+      "importance": "low",
+      "forecast": "-1.7%",
+      "previous": "0.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Core PPI m/m",
+      "importance": "high",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Empire State Manufacturing Index",
+      "importance": "low",
+      "forecast": "10.4",
+      "previous": "7.8",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "PPI m/m",
+      "importance": "high",
+      "forecast": "-0.1%",
+      "previous": "0.3%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "23:13",
+      "country": "NZD",
+      "name": "GDT Price Index",
+      "importance": "low",
+      "forecast": null,
+      "previous": "-3.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    }
+  ]
+}
