@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-16",
+  "generated_at_jst": "2026-12-16T18:11:01+09:00",
+  "source_count": 3,
+  "event_count": 39,
+  "confirmed_count": 0,
+  "events": [
+    {
+      "time_jst": "00:00",
+      "country": "USD",
+      "name": "FOMC Member Bowman Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "01:15",
+      "country": "ALL",
+      "name": "G20 Meetings",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "03:15",
+      "country": "USD",
+      "name": "FOMC Member Williams Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "04:20",
+      "country": "CAD",
+      "name": "BOC Gov Macklem Speaks",
+      "importance": "medium",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "05:00",
+      "country": "NZD",
+      "name": "Westpac Consumer Sentiment",
+      "importance": "low",
+      "forecast": null,
+      "previous": "89.5",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "06:00",
+      "country": "USD",
+      "name": "TIC Long-Term Purchases",
+      "importance": "low",
+      "forecast": "164.2B",
+      "previous": "155.3B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "06:30",
+      "country": "USD",
+      "name": "API Weekly Statistical Bulletin",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "06:45",
+      "country": "NZD",
+      "name": "Current Account",
+      "importance": "low",
+      "forecast": "-9.14B",
+      "previous": "-1.67B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "07:00",
+      "country": "AUD",
+      "name": "Flash Manufacturing PMI",
+      "importance": "low",
+      "forecast": null,
+      "previous": "48.7",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "07:00",
+      "country": "AUD",
+      "name": "Flash Services PMI",
+      "importance": "low",
+      "forecast": null,
+      "previous": "46.2",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "08:50",
+      "country": "JPY",
+      "name": "Core Machinery Orders m/m",
+      "importance": "low",
+      "forecast": "1.6%",
+      "previous": "-0.3%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "08:50",
+      "country": "JPY",
+      "name": "Trade Balance",
+      "importance": "low",
+      "forecast": "-0.78T",
+      "previous": "-0.77T",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:02",
+      "country": "AUD",
+      "name": "MI Leading Index m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "0.0%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:30",
+      "country": "JPY",
+      "name": "Flash Manufacturing PMI",
+      "importance": "low",
+      "forecast": "53.5",
+      "previous": "53.7",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "13:30",
+      "country": "JPY",
+      "name": "Tertiary Industry Activity m/m",
+      "importance": "low",
+      "forecast": "0.7%",
+      "previous": "-0.5%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "CPI y/y",
+      "importance": "high",
+      "forecast": "3.7%",
+      "previous": "3.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Core CPI y/y",
+      "importance": "low",
+      "forecast": "2.9%",
+      "previous": "2.8%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "PPI Input m/m",
+      "importance": "low",
+      "forecast": "-0.5%",
+      "previous": "2.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "PPI Output m/m",
+      "importance": "low",
+      "forecast": "-0.1%",
+      "previous": "0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "RPI y/y",
+      "importance": "low",
+      "forecast": "4.5%",
+      "previous": "4.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:15",
+      "country": "EUR",
+      "name": "French Flash Manufacturing PMI",
+      "importance": "medium",
+      "forecast": "47.9",
+      "previous": "47.9",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:15",
+      "country": "EUR",
+      "name": "French Flash Services PMI",
+      "importance": "medium",
+      "forecast": "48.1",
+      "previous": "46.6",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:30",
+      "country": "EUR",
+      "name": "German Flash Manufacturing PMI",
+      "importance": "medium",
+      "forecast": "54.8",
+      "previous": "55.0",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:30",
+      "country": "EUR",
+      "name": "German Flash Services PMI",
+      "importance": "medium",
+      "forecast": "54.6",
+      "previous": "54.0",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:00",
+      "country": "EUR",
+      "name": "Flash Manufacturing PMI",
+      "importance": "low",
+      "forecast": "52.9",
+      "previous": "52.9",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:00",
+      "country": "EUR",
+      "name": "Flash Services PMI",
+      "importance": "low",
+      "forecast": "51.6",
+      "previous": "51.2",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:30",
+      "country": "GBP",
+      "name": "Flash Manufacturing PMI",
+      "importance": "medium",
+      "forecast": "52.9",
+      "previous": "52.7",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:30",
+      "country": "GBP",
+      "name": "Flash Services PMI",
+      "importance": "medium",
+      "forecast": "53.0",
+      "previous": "52.0",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:30",
+      "country": "GBP",
+      "name": "HPI y/y",
+      "importance": "low",
+      "forecast": "1.0%",
+      "previous": "1.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Italian Trade Balance",
+      "importance": "low",
+      "forecast": "2.87B",
+      "previous": "2.08B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "19:00",
+      "country": "EUR",
+      "name": "Trade Balance",
+      "importance": "low",
+      "forecast": "-5.2B",
+      "previous": "-8.7B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Core Retail Sales m/m",
+      "importance": "high",
+      "forecast": "-0.1%",
+      "previous": "0.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Retail Sales m/m",
+      "importance": "high",
+      "forecast": "0.0%",
+      "previous": "0.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:00",
+      "country": "CHF",
+      "name": "SNB Quarterly Bulletin",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:00",
+      "country": "USD",
+      "name": "FOMC Member Bowman Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:15",
+      "country": "USD",
+      "name": "Capacity Utilization Rate",
+      "importance": "low",
+      "forecast": "76.7%",
+      "previous": "76.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:15",
+      "country": "USD",
+      "name": "Industrial Production m/m",
+      "importance": "low",
+      "forecast": "0.1%",
+      "previous": "-0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:45",
+      "country": "USD",
+      "name": "Flash Manufacturing PMI",
+      "importance": "low",
+      "forecast": "54.0",
+      "previous": "54.5",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:45",
+      "country": "USD",
+      "name": "Flash Services PMI",
+      "importance": "low",
+      "forecast": "54.5",
+      "previous": "54.7",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "single source: 00:00 USD FOMC Member Bowman Speaks",
+    "single source: 01:15 ALL G20 Meetings",
+    "single source: 03:15 USD FOMC Member Williams Speaks",
+    "single source: 04:20 CAD BOC Gov Macklem Speaks",
+    "single source: 05:00 NZD Westpac Consumer Sentiment",
+    "single source: 06:00 USD TIC Long-Term Purchases",
+    "single source: 06:30 USD API Weekly Statistical Bulletin",
+    "single source: 06:45 NZD Current Account",
+    "single source: 07:00 AUD Flash Manufacturing PMI",
+    "single source: 07:00 AUD Flash Services PMI",
+    "single source: 08:50 JPY Core Machinery Orders m/m",
+    "single source: 08:50 JPY Trade Balance",
+    "single source: 09:02 AUD MI Leading Index m/m",
+    "single source: 09:30 JPY Flash Manufacturing PMI",
+    "single source: 13:30 JPY Tertiary Industry Activity m/m",
+    "single source: 16:00 GBP CPI y/y",
+    "single source: 16:00 GBP Core CPI y/y",
+    "single source: 16:00 GBP PPI Input m/m",
+    "single source: 16:00 GBP PPI Output m/m",
+    "single source: 16:00 GBP RPI y/y",
+    "single source: 17:15 EUR French Flash Manufacturing PMI",
+    "single source: 17:15 EUR French Flash Services PMI",
+    "single source: 17:30 EUR German Flash Manufacturing PMI",
+    "single source: 17:30 EUR German Flash Services PMI",
+    "single source: 18:00 EUR Flash Manufacturing PMI",
+    "single source: 18:00 EUR Flash Services PMI",
+    "single source: 18:30 GBP Flash Manufacturing PMI",
+    "single source: 18:30 GBP Flash Services PMI",
+    "single source: 18:30 GBP HPI y/y",
+    "single source: 19:00 EUR Italian Trade Balance",
+    "single source: 19:00 EUR Trade Balance",
+    "single source: 22:30 USD Core Retail Sales m/m",
+    "single source: 22:30 USD Retail Sales m/m",
+    "single source: 23:00 CHF SNB Quarterly Bulletin",
+    "single source: 23:00 USD FOMC Member Bowman Speaks",
+    "single source: 23:15 USD Capacity Utilization Rate",
+    "single source: 23:15 USD Industrial Production m/m",
+    "single source: 23:45 USD Flash Manufacturing PMI",
+    "single source: 23:45 USD Flash Services PMI",
+    "no events confirmed by a second source or official schedule"
+  ],
+  "publish_ready": false
+}
