@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-18",
+  "generated_at_jst": "2026-12-18T08:37:06+09:00",
+  "source_count": 3,
+  "event_count": 22,
+  "confirmed_count": 1,
+  "events": [
+    {
+      "time_jst": "00:00",
+      "country": "USD",
+      "name": "Pending Home Sales m/m",
+      "importance": "low",
+      "forecast": "0.2%",
+      "previous": "-4.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "00:30",
+      "country": "USD",
+      "name": "Natural Gas Storage",
+      "importance": "low",
+      "forecast": "-43B",
+      "previous": "-23B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "04:00",
+      "country": "GBP",
+      "name": "MPC Member Mann Speaks",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "06:45",
+      "country": "NZD",
+      "name": "FPI m/m",
+      "importance": "low",
+      "forecast": null,
+      "previous": "-0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "06:45",
+      "country": "NZD",
+      "name": "Trade Balance",
+      "importance": "low",
+      "forecast": "-1630M",
+      "previous": "-2772M",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "08:30",
+      "country": "JPY",
+      "name": "National Core CPI y/y",
+      "importance": "low",
+      "forecast": "2.6%",
+      "previous": "2.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:00",
+      "country": "NZD",
+      "name": "ANZ Business Confidence",
+      "importance": "low",
+      "forecast": null,
+      "previous": "57.0",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:01",
+      "country": "GBP",
+      "name": "GfK Consumer Confidence",
+      "importance": "low",
+      "forecast": "-21",
+      "previous": "-22",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "12:30",
+      "country": "JPY",
+      "name": "BOJ Policy Rate",
+      "importance": "high",
+      "forecast": "<1.50%",
+      "previous": "<1.25%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "12:30",
+      "country": "JPY",
+      "name": "Monetary Policy Statement",
+      "importance": "high",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "15:30",
+      "country": "JPY",
+      "name": "BOJ Press Conference",
+      "importance": "high",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "EUR",
+      "name": "German GfK Consumer Climate",
+      "importance": "low",
+      "forecast": "-29.7",
+      "previous": "-30.2",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "EUR",
+      "name": "German PPI m/m",
+      "importance": "low",
+      "forecast": "-0.1%",
+      "previous": "1.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Retail Sales m/m",
+      "importance": "medium",
+      "forecast": "-0.3%",
+      "previous": "0.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:00",
+      "country": "EUR",
+      "name": "Current Account",
+      "importance": "low",
+      "forecast": "10.2B",
+      "previous": "12.5B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "20:00",
+      "country": "GBP",
+      "name": "CBI Industrial Order Expectations",
+      "importance": "low",
+      "forecast": "-13",
+      "previous": "-12",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "20:15",
+      "country": "EUR",
+      "name": "EU Economic Summit",
+      "importance": "medium",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Core Retail Sales m/m",
+      "importance": "low",
+      "forecast": "-1.1%",
+      "previous": "1.0%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "Retail Sales m/m",
+      "importance": "low",
+      "forecast": "-1.4%",
+      "previous": "0.8%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Current Account",
+      "importance": "low",
+      "forecast": "-328B",
+      "previous": "-246B",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "importance": "medium",
+      "forecast": null,
+      "previous": null,
+      "official": true,
+      "source_url": "https://www.bea.gov/news/schedule",
+      "sources": [
+        "us-bea-official-schedule"
+      ],
+      "confirmed": true
+    },
+    {
+      "time_jst": "23:00",
+      "country": "EUR",
+      "name": "Belgian NBB Business Climate",
+      "importance": "low",
+      "forecast": "-14.1",
+      "previous": "-14.7",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "single source: 00:00 USD Pending Home Sales m/m",
+    "single source: 00:30 USD Natural Gas Storage",
+    "single source: 04:00 GBP MPC Member Mann Speaks",
+    "single source: 06:45 NZD FPI m/m",
+    "single source: 06:45 NZD Trade Balance",
+    "single source: 08:30 JPY National Core CPI y/y",
+    "single source: 09:00 NZD ANZ Business Confidence",
+    "single source: 09:01 GBP GfK Consumer Confidence",
+    "single source: 12:30 JPY BOJ Policy Rate",
+    "single source: 12:30 JPY Monetary Policy Statement",
+    "single source: 15:30 JPY BOJ Press Conference",
+    "single source: 16:00 EUR German GfK Consumer Climate",
+    "single source: 16:00 EUR German PPI m/m",
+    "single source: 16:00 GBP Retail Sales m/m",
+    "single source: 18:00 EUR Current Account",
+    "single source: 20:00 GBP CBI Industrial Order Expectations",
+    "single source: 20:15 EUR EU Economic Summit",
+    "single source: 22:30 CAD Core Retail Sales m/m",
+    "single source: 22:30 CAD Retail Sales m/m",
+    "single source: 22:30 USD Current Account",
+    "single source: 23:00 EUR Belgian NBB Business Climate"
+  ],
+  "publish_ready": true
+}
