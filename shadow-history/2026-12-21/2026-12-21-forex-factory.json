@@ -1,0 +1,77 @@
+{
+  "source": "forex-factory-weekly-feed",
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-21T08:30:12+09:00",
+  "events": [
+    {
+      "time_jst": "09:30",
+      "country": "AUD",
+      "name": "Private Sector Credit m/m",
+      "importance": "low",
+      "forecast": "0.4%",
+      "previous": "0.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "10:00",
+      "country": "CNY",
+      "name": "1-y Loan Prime Rate",
+      "importance": "low",
+      "forecast": "3.00%",
+      "previous": "3.00%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "10:00",
+      "country": "CNY",
+      "name": "5-y Loan Prime Rate",
+      "importance": "low",
+      "forecast": "3.50%",
+      "previous": "3.50%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "11:00",
+      "country": "NZD",
+      "name": "Credit Card Spending y/y",
+      "importance": "low",
+      "forecast": null,
+      "previous": "5.0%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "16:02",
+      "country": "CNY",
+      "name": "Foreign Direct Investment ytd/y",
+      "importance": "low",
+      "forecast": null,
+      "previous": "-2.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "20:00",
+      "country": "EUR",
+      "name": "German Buba Monthly Report",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+      "time_jst": "20:00",
+      "country": "GBP",
+      "name": "CBI Realized Sales",
+      "importance": "low",
+      "forecast": "8",
+      "previous": "9",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    }
+  ]
+}
