@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-23",
+  "generated_at_jst": "2026-12-23T09:27:29+09:00",
+  "source_count": 3,
+  "event_count": 17,
+  "confirmed_count": 2,
+  "events": [
+    {
+      "time_jst": "00:00",
+      "country": "USD",
+      "name": "CB Consumer Confidence",
+      "importance": "medium",
+      "forecast": "101.6",
+      "previous": "103.3",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "00:00",
+      "country": "USD",
+      "name": "Richmond Manufacturing Index",
+      "importance": "low",
+      "forecast": "4",
+      "previous": "3",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "06:30",
+      "country": "USD",
+      "name": "API Weekly Statistical Bulletin",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "08:50",
+      "country": "JPY",
+      "name": "Monetary Policy Meeting Minutes",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "EUR",
+      "name": "German Import Prices m/m",
+      "importance": "low",
+      "forecast": "-0.4%",
+      "previous": "1.8%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:02",
+      "country": "CNY",
+      "name": "Foreign Direct Investment ytd/y",
+      "importance": "low",
+      "forecast": null,
+      "previous": "-2.4%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:00",
+      "country": "CHF",
+      "name": "UBS Economic Expectations",
+      "importance": "low",
+      "forecast": null,
+      "previous": "2.3",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "CAD",
+      "name": "GDP m/m",
+      "importance": "high",
+      "forecast": "0.2%",
+      "previous": "-0.3%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Core Durable Goods Orders m/m",
+      "importance": "low",
+      "forecast": "0.4%",
+      "previous": "0.5%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Core PCE Price Index m/m",
+      "importance": "high",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Durable Goods Orders m/m",
+      "importance": "low",
+      "forecast": "-0.7%",
+      "previous": "0.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Final GDP Price Index q/q",
+      "importance": "medium",
+      "forecast": "1.9%",
+      "previous": "1.9%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Final GDP q/q",
+      "importance": "high",
+      "forecast": "4.3%",
+      "previous": "4.3%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "importance": "high",
+      "forecast": null,
+      "previous": null,
+      "official": true,
+      "source_url": "https://www.bea.gov/news/schedule",
+      "sources": [
+        "us-bea-official-schedule"
+      ],
+      "confirmed": true
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Personal Income and Outlays, November 2026",
+      "importance": "high",
+      "forecast": null,
+      "previous": null,
+      "official": true,
+      "source_url": "https://www.bea.gov/news/schedule",
+      "sources": [
+        "us-bea-official-schedule"
+      ],
+      "confirmed": true
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Personal Income m/m",
+      "importance": "low",
+      "forecast": "0.3%",
+      "previous": "0.7%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Personal Spending m/m",
+      "importance": "low",
+      "forecast": "0.3%",
+      "previous": "0.3%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "single source: 00:00 USD CB Consumer Confidence",
+    "single source: 00:00 USD Richmond Manufacturing Index",
+    "single source: 06:30 USD API Weekly Statistical Bulletin",
+    "single source: 08:50 JPY Monetary Policy Meeting Minutes",
+    "single source: 16:00 EUR German Import Prices m/m",
+    "single source: 16:02 CNY Foreign Direct Investment ytd/y",
+    "single source: 18:00 CHF UBS Economic Expectations",
+    "single source: 22:30 CAD GDP m/m",
+    "single source: 22:30 USD Core Durable Goods Orders m/m",
+    "single source: 22:30 USD Core PCE Price Index m/m",
+    "single source: 22:30 USD Durable Goods Orders m/m",
+    "single source: 22:30 USD Final GDP Price Index q/q",
+    "single source: 22:30 USD Final GDP q/q",
+    "single source: 22:30 USD Personal Income m/m",
+    "single source: 22:30 USD Personal Spending m/m"
+  ],
+  "publish_ready": true
+}
