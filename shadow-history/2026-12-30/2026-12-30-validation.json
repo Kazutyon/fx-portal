@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-30",
+  "generated_at_jst": "2026-12-30T10:19:21+09:00",
+  "source_count": 3,
+  "event_count": 7,
+  "confirmed_count": 0,
+  "events": [
+    {
+      "time_jst": "06:30",
+      "country": "USD",
+      "name": "API Weekly Statistical Bulletin",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:00",
+      "country": "GBP",
+      "name": "Nationwide HPI m/m",
+      "importance": "low",
+      "forecast": "-0.1%",
+      "previous": "-0.2%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:00",
+      "country": "CHF",
+      "name": "KOF Economic Barometer",
+      "importance": "low",
+      "forecast": "105.6",
+      "previous": "106.1",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "17:00",
+      "country": "EUR",
+      "name": "Spanish Flash CPI y/y",
+      "importance": "low",
+      "forecast": "3.7%",
+      "previous": "4.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:00",
+      "country": "EUR",
+      "name": "M3 Money Supply y/y",
+      "importance": "low",
+      "forecast": "3.5%",
+      "previous": "3.6%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "18:00",
+      "country": "EUR",
+      "name": "Private Loans y/y",
+      "importance": "low",
+      "forecast": "3.1%",
+      "previous": "3.1%",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "23:45",
+      "country": "USD",
+      "name": "Chicago PMI",
+      "importance": "low",
+      "forecast": "56.2",
+      "previous": "57.4",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "single source: 06:30 USD API Weekly Statistical Bulletin",
+    "single source: 16:00 GBP Nationwide HPI m/m",
+    "single source: 17:00 CHF KOF Economic Barometer",
+    "single source: 17:00 EUR Spanish Flash CPI y/y",
+    "single source: 18:00 EUR M3 Money Supply y/y",
+    "single source: 18:00 EUR Private Loans y/y",
+    "single source: 23:45 USD Chicago PMI",
+    "no high-importance events",
+    "no events confirmed by a second source or official schedule"
+  ],
+  "publish_ready": false
+}
