@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-31",
+  "generated_at_jst": "2026-12-31T10:01:07+09:00",
+  "source_count": 3,
+  "event_count": 7,
+  "confirmed_count": 0,
+  "events": [
+    {
+      "time_jst": "00:30",
+      "country": "USD",
+      "name": "Crude Oil Inventories",
+      "importance": "low",
+      "forecast": "0.5M",
+      "previous": "0.8M",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "04:00",
+      "country": "USD",
+      "name": "FOMC Meeting Minutes",
+      "importance": "high",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "09:00",
+      "country": "JPY",
+      "name": "Bank Holiday",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "10:30",
+      "country": "CNY",
+      "name": "Manufacturing PMI",
+      "importance": "low",
+      "forecast": "49.4",
+      "previous": "49.4",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "10:30",
+      "country": "CNY",
+      "name": "Non-Manufacturing PMI",
+      "importance": "low",
+      "forecast": "49.7",
+      "previous": "49.7",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "16:02",
+      "country": "EUR",
+      "name": "German Bank Holiday",
+      "importance": "low",
+      "forecast": null,
+      "previous": null,
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    },
+    {
+      "time_jst": "22:30",
+      "country": "USD",
+      "name": "Unemployment Claims",
+      "importance": "low",
+      "forecast": "188K",
+      "previous": "181K",
+      "official": false,
+      "source_url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "sources": [
+        "forex-factory-weekly-feed"
+      ],
+      "confirmed": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "single source: 00:30 USD Crude Oil Inventories",
+    "single source: 04:00 USD FOMC Meeting Minutes",
+    "single source: 09:00 JPY Bank Holiday",
+    "single source: 10:30 CNY Manufacturing PMI",
+    "single source: 10:30 CNY Non-Manufacturing PMI",
+    "single source: 16:02 EUR German Bank Holiday",
+    "single source: 22:30 USD Unemployment Claims",
+    "no events confirmed by a second source or official schedule"
+  ],
+  "publish_ready": false
+}
